@@ -70,15 +70,6 @@ plane-cr/
 
 ---
 
-## 🚧 Próximos pasos (Roadmap)
-
-* [ ] Integrar controles de movimiento para el sprite de la aeronave (`planesprites.png`).
-* [ ] Implementar detección de colisiones (*hitboxes*) entre el avión y las aves.
-* [ ] Añadir sistema de puntuación y pantalla de *Game Over*.
-* [ ] Completar el menú de configuración de volumen y controles en *Options*.
-
----
-
 ## 👥 Autores
 * [@juanchairez](https://github.com/juanchairez)
 * [@adrianhumberto](https://github.com/adrianhumberto)
